@@ -1,0 +1,9 @@
+<div class="container">
+    <h1>Marioridade</h1>
+    <p>Digite a sua idade:</p>
+    <input type="number" [(ngModel)]="idade" placeholder="Ex: 18">
+    <button (click)="MaiorMenor()">Enviar</button>
+    <div>
+        <p>Situação: <strong>{{ resultado }}</strong></p>
+    </div>
+</div>
